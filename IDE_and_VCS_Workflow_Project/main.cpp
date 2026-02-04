@@ -1,10 +1,10 @@
 // This is a simple C++ program that prints
-// "Hellow, World!" to the console.
+// "Hello, World!" to the console.
 #include <iostream>
 
 using namespace std;
 
 int main() {
-	cout << "Hello, World!" << endl;
+	cout << "Hello, Austin!" << endl;
 	return 0;
 }
